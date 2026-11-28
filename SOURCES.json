@@ -1,0 +1,247 @@
+{
+  "schema": 1,
+  "upstream": "itdoginfo/allow-domains",
+  "srs_release": "2026-11-23_20-28",
+  "srs_published_at": "2026-11-23T20:28:34Z",
+  "subnet_commit": "73bea2a42d86521cf3d355fd0c8dbc52eca872c6",
+  "files": [
+    {
+      "name": "anime.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/anime.srs",
+      "size": 448,
+      "sha256": "0bc97d59066be1c860d67e5ec7edd806be7d8e6d9a9773d8a8edd3f6ececa087",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "block.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/block.srs",
+      "size": 2741,
+      "sha256": "12f30ee95cb5d6d3c0d0ad937b0b6aa2ef04ac1c553c2b048fcad106eec0429f",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "cloudflare.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/cloudflare.srs",
+      "size": 230,
+      "sha256": "fbf51d38de31d609385363434d2018351911a59ba87b23ecba772105479cb28a",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "cloudfront.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/cloudfront.srs",
+      "size": 923,
+      "sha256": "a3394cd5515da540af8f0ef0c7fc8a1a68e9bc0b77121c809dc33a3ae64a973f",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "digitalocean.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/digitalocean.srs",
+      "size": 721,
+      "sha256": "7acb2c3eb893351394a839fbf5af51c44737b62472d69e2cdc61b2d66b3b2edc",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "discord.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/discord.srs",
+      "size": 429,
+      "sha256": "516b6812514646a8e740ed37c474407583a95d469881ec600a4f421a58d01a06",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "geoblock.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/geoblock.srs",
+      "size": 3751,
+      "sha256": "2f041e1797e4e8b8ec2b7a816a602b8fe3153bf0b3714d023a62747bf4672b71",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "google_ai.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/google_ai.srs",
+      "size": 375,
+      "sha256": "37dbf43fb9fc326ef32e85703a0eba131c3a7580b67d44f305693a057f9c25a4",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "google_play.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/google_play.srs",
+      "size": 227,
+      "sha256": "e823a3ea075cc8adff83f60bfef37f0ad935067d59b5fd26971be5e07ad71a6c",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "hdrezka.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/hdrezka.srs",
+      "size": 196,
+      "sha256": "f8f6405d2c8e0ed196da65250c38d451d54ed03898cc6798223883a2aa07314a",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "hetzner.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/hetzner.srs",
+      "size": 615,
+      "sha256": "883228c6c173556eb2013d2f752435287ffe11fae728b275b7b3c397f850420d",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "hodca.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/hodca.srs",
+      "size": 2163,
+      "sha256": "1f04ea4e1cf2223d4ffa042573117a937970e8098bab002ca65ba7a3ee9e797d",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "ipv4-cloudflare.lst",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/73bea2a42d86521cf3d355fd0c8dbc52eca872c6/Subnets/IPv4/cloudflare.lst",
+      "size": 231,
+      "sha256": "ec7cbcfadc91344da6b906b2c564ddd0c9f35de1054f50502762743fee07c5bf",
+      "upstream_digest_verified": false
+    },
+    {
+      "name": "ipv4-cloudfront.lst",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/73bea2a42d86521cf3d355fd0c8dbc52eca872c6/Subnets/IPv4/cloudfront.lst",
+      "size": 3393,
+      "sha256": "c23819446c728776182fa097ddfb469ed2495acba2ecb5ab053dc3ec4d3da81c",
+      "upstream_digest_verified": false
+    },
+    {
+      "name": "ipv4-digitalocean.lst",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/73bea2a42d86521cf3d355fd0c8dbc52eca872c6/Subnets/IPv4/digitalocean.lst",
+      "size": 2738,
+      "sha256": "10e86c802966e672eb351bfed2ac7ba864c981de15e62ab95fef31a7610efa17",
+      "upstream_digest_verified": false
+    },
+    {
+      "name": "ipv4-discord.lst",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/73bea2a42d86521cf3d355fd0c8dbc52eca872c6/Subnets/IPv4/discord.lst",
+      "size": 143,
+      "sha256": "63b7993720bb2db42a70d52d6bbb87e918f9f2cb7cedd32670b32da2f92815ed",
+      "upstream_digest_verified": false
+    },
+    {
+      "name": "ipv4-hetzner.lst",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/73bea2a42d86521cf3d355fd0c8dbc52eca872c6/Subnets/IPv4/hetzner.lst",
+      "size": 1251,
+      "sha256": "0620134b530df3a3b6f7f2f56fc80baf3a29d94122a81cd560ba4f6d79016f0d",
+      "upstream_digest_verified": false
+    },
+    {
+      "name": "ipv4-meta.lst",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/73bea2a42d86521cf3d355fd0c8dbc52eca872c6/Subnets/IPv4/meta.lst",
+      "size": 1311,
+      "sha256": "f40e5ba1ded30dceb01300ac2b0644806749620ddd0c8359f90520a5cc2dafb4",
+      "upstream_digest_verified": false
+    },
+    {
+      "name": "ipv4-ovh.lst",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/73bea2a42d86521cf3d355fd0c8dbc52eca872c6/Subnets/IPv4/ovh.lst",
+      "size": 10160,
+      "sha256": "3e694d25583e6b2fa5d3ee330d9e09ca8c2408c03b0d868f230bac670103c3cd",
+      "upstream_digest_verified": false
+    },
+    {
+      "name": "ipv4-roblox.lst",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/73bea2a42d86521cf3d355fd0c8dbc52eca872c6/Subnets/IPv4/roblox.lst",
+      "size": 30,
+      "sha256": "def5f8263c5342f0f341c1cea842b23654a778523cb6bb74eef46a40e3571f66",
+      "upstream_digest_verified": false
+    },
+    {
+      "name": "ipv4-telegram.lst",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/73bea2a42d86521cf3d355fd0c8dbc52eca872c6/Subnets/IPv4/telegram.lst",
+      "size": 151,
+      "sha256": "985fc6c3cc167f67baa8d7fb4b27f1b9307f179639c421c0900c0f04b7b63cac",
+      "upstream_digest_verified": false
+    },
+    {
+      "name": "ipv4-twitter.lst",
+      "url": "https://raw.githubusercontent.com/itdoginfo/allow-domains/73bea2a42d86521cf3d355fd0c8dbc52eca872c6/Subnets/IPv4/twitter.lst",
+      "size": 158,
+      "sha256": "b8011e0b7f29cef61a76580c75f6840bc6fc3eae0f747fdc5672cc9090c7c6f5",
+      "upstream_digest_verified": false
+    },
+    {
+      "name": "meta.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/meta.srs",
+      "size": 552,
+      "sha256": "760b1757bee1be1d90052229d493ab8ff37d1cc712cb6ce378a00be06f92d7e8",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "news.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/news.srs",
+      "size": 1464,
+      "sha256": "c89648d6f274147073a706f5bd23cd8c5dd493764cf0dcfb4f6dbeb289308ea1",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "ovh.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/ovh.srs",
+      "size": 3411,
+      "sha256": "f8117000d33422c7586ea2a27df00808536bd8199274fc9578444a14f0217587",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "porn.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/porn.srs",
+      "size": 494,
+      "sha256": "7f7d514ef002cf9d92125759955404703b0b50b194dde52df9f8030352d99e86",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "roblox.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/roblox.srs",
+      "size": 111,
+      "sha256": "aaae11347e4ded3882ed1185cbb87cdc2001b9405c209d134fcfd55fd006492d",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "russia_inside.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/russia_inside.srs",
+      "size": 8758,
+      "sha256": "b14105d17273ed6084334bf6fa1a781a5e95d66c2fff1f345c4cd8fe1836dc7b",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "russia_outside.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/russia_outside.srs",
+      "size": 474,
+      "sha256": "792f961204ca9bd7d7438888e77ab673dc82ebfce82662267cb8181bf04d2a30",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "telegram.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/telegram.srs",
+      "size": 319,
+      "sha256": "87f6bf28fd5586329abfeb4a856a7515df6ab852e2b39a2c26266881e2f38ba6",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "tiktok.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/tiktok.srs",
+      "size": 197,
+      "sha256": "353fdd658bd48c88885a2ff97ec27da30934c28f43172fb003a7c5e58392002d",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "twitter.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/twitter.srs",
+      "size": 373,
+      "sha256": "f31736c1c591fd5d4dc80a0cd97a7f4285da863a0125216b48552244bbf4adf8",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "ukraine_inside.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/ukraine_inside.srs",
+      "size": 10454,
+      "sha256": "751273b54bc575c92b3a4599abe4205f2d9c7fd4da3e55dd4050b8f6e03d84d9",
+      "upstream_digest_verified": true
+    },
+    {
+      "name": "youtube.srs",
+      "url": "https://github.com/itdoginfo/allow-domains/releases/download/2026-11-23_20-28/youtube.srs",
+      "size": 264,
+      "sha256": "dd90c07b226531bd4b4b10d53abb0f8812d2e51c01d98491c38f4b44e1449bf6",
+      "upstream_digest_verified": true
+    }
+  ]
+}
