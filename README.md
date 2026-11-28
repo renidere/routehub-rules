@@ -19,12 +19,12 @@ Do not trust a replacement key supplied with downloaded data. The reference
 public key fingerprint is `03b2360860743e28`.
 
 Primary: <https://raw.githubusercontent.com/renidere/routehub-rules/main/bundle.json>.
-Mirror: <https://cdn.jsdelivr.net/gh/renidere/routehub-rules@main/bundle.json>.
-For immutable access, replace `main` with the exact public data commit.
+Mirror: <https://cdn.jsdelivr.net/gh/renidere/routehub-rules@1/bundle.json>.
+For immutable access, replace `1` with an exact data version tag or public commit.
 
 The publisher must request and hash-check the complete immutable bundle through
 the mirror before declaring a version mirrored. A first cache miss still needs
-the origin; mutable branch URLs may temporarily serve an earlier signed version.
+the origin; the retained semver channel may temporarily serve an earlier signed version.
 An unavailable or stale source must leave the client's last-good rules intact.
 
 Upstream data: [itdoginfo/allow-domains](https://github.com/itdoginfo/allow-domains).
